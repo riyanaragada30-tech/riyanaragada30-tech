@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Riya Singh! 👋
 
-<!--
-**riyanaragada30-tech/riyanaragada30-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🌱 Exploring Data Analytics, Artificial Intelligence and Web Development.
+- 💻 Learning programming and problem-solving.
+- 📊 Interested in data analysis and extracting insights from data.
+- 🌐 Exploring frontend web development.
+- 🚀 Improving my technical skills through continuous learning and projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Programming Languages
+- Python
+- Java
+- C
+
+## 🌐 Web Development
+- HTML
+- CSS
+- JavaScript
+
+## 📚 Computer Science Fundamentals
+- Data Structures & Algorithms (DSA)
+
+## 🎯 Current Goals
+- Strengthen programming fundamentals.
+- Improve problem-solving skills.
+- Learn Data Analytics and AI.
+- Develop responsive websites.
+- Build practical projects.
+
+## ✨ My Philosophy
+"Learn every day, build consistently, and grow continuously."
